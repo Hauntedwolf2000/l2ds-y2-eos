@@ -1,0 +1,115 @@
+/* =========================================================================
+   L1 · Foundation Level (Grades 1 to 3): bright, playful, kid-friendly.
+   Sky-blue canvas, candy purple, sunshine yellow; top dashboard header with the kids and the robot,
+   a white stage card, three side cards, and a rounded progress trail along the bottom.
+   Geometry (1920 x 1080): header 176 | body (stage 1452 + side 392) | footer 108.
+   ========================================================================= */
+.lv-l1{
+  --bg:#e9f4ff;--surface:#fff;--surface-2:#effaf8;--ink:#12303a;--ink-2:#2f5a66;--muted:#557783;--line:#c8e8e2;
+  --brand:#0e9f8e;--brand-600:#08766a;--brand-100:#d5f4ee;--brand-50:#eefaf7;--on-brand:#fff;
+  --accent:#ffd93d;--accent-600:#d4a900;--accent-100:#fff7d0;--on-accent:#3a2a00;
+  --ok:#2fb457;--bad:#d1432b;
+  --z1:#00a6b8;--z2:#2f6fd0;--z3:#1d9bd1;--z4:#7cc242;--z5:#e0407f;--z6:#ff8a2b;
+  --head:#0b4a56;
+  --stage-bg:#fff;--stage-line:#bfe5de;--card:#fff;--card-line:#cdebe5;
+  --scene-shade-a:rgba(255,255,255,.30);--scene-shade-b:rgba(255,255,255,.50);
+  --q-shade-a:rgba(255,255,255,.84);--q-shade-b:rgba(255,255,255,.92);
+  --panel-glass:rgba(255,255,255,.95);
+  --face-ring:#ffd93d;--face-bg:#fff;--face-glow:0 10px 26px rgba(8,90,100,.30);
+  --q-bubble:#fff;--play-bg:rgba(255,255,255,.96);--play-edge:#fff;--bar-track:#d3eee8;
+  --opt-bg:#fff;--opt-line:#c8e8e2;--mark-line:#78bdb0;--sel-glow:0 0 0 4px rgba(14,159,142,.14);
+  --chip-bg:#fff;--chip-line:#b5dcd4;--chip-edge:#c3e4de;--tray-bg:#f0faf8;--zone-bg:#fff;--zone-line:#8fcfc4;
+  --bk0:#2fb457;--bk1:#1d9bd1;--glow-a:rgba(255,217,61,.75);
+  --score-bg:linear-gradient(160deg,#0e9f8e,#36c9b4);
+  --node-bg:#fff;--node-line:#b9ddd6;--node-on:#2fb457;
+  --meter-a:#6fdc4a;--meter-b:#2fb457;
+  --sh-1:0 4px 14px rgba(8,90,100,.12);--sh-3:0 16px 44px rgba(6,70,80,.24);
+  --pad:30px;--fs-h1:80px;--fs-talk:40px;--fs-q:33px;--fs-opt:30px;--fs-chip:29px;
+  --opt-h:78px;--chip-h:68px;--face-xl:360px;--face-l:330px;--face-s:108px;--tray-w:470px;--badge-big:330px;
+  --dock-h:84px;--act-h:108px;
+  display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:176px minmax(0,1fr) var(--act-h);padding:0 24px 14px;
+  background:
+    radial-gradient(ellipse 60% 24% at 50% 112%,rgba(110,200,90,.30),transparent 70%),
+    radial-gradient(circle at 8% 6%,rgba(255,255,255,.95) 0 54px,transparent 56px),
+    radial-gradient(circle at 12% 9%,rgba(255,255,255,.9) 0 40px,transparent 42px),
+    radial-gradient(circle at 92% 8%,rgba(255,255,255,.9) 0 50px,transparent 52px),
+    linear-gradient(180deg,#cfe8ff 0,#eaf5ff 220px,#effaf7 100%);
+}
+
+/* ----- header ----- */
+.lv-l1 .hd{display:grid;grid-template-columns:316px minmax(0,1fr) auto;align-items:center;gap:26px;min-width:0}
+.lv-l1 .hd__kids{width:100%;max-height:164px;object-fit:contain;object-position:left center;align-self:center}
+.lv-l1 .hd__main{display:flex;align-items:center;gap:34px;min-width:0;align-self:center}
+.lv-l1 .hd__brand{display:flex;align-items:center;gap:16px;min-width:0}
+.lv-l1 .logo-chip{box-shadow:var(--sh-1);border:2px solid var(--line);height:76px;padding:8px 20px;border-radius:18px}
+.lv-l1 .pop-back{position:absolute;inset:0;z-index:55;background:rgba(4,28,36,.55)}
+.lv-l1 .pop-back[hidden]{display:none}
+.lv-l1 .hd__div{width:3px;height:64px;background:#b2ddd5;border-radius:2px;flex:none}
+.lv-l1 .tools__div{width:3px;height:44px;background:#b2ddd5;border-radius:2px;flex:none;margin:0 6px}
+.lv-l1 .hd__title{display:grid;gap:2px;min-width:0}
+.lv-l1 .hd__title b{font:700 50px/1 var(--font-head);color:var(--head);white-space:nowrap}
+.lv-l1 .hd__title span{justify-self:start;font:700 26px/1 var(--font-head);color:#4a2a00;padding:4px 20px 5px;border-radius:8px 18px 10px 18px;background:linear-gradient(180deg,#fff09a,#ffd93d);transform:rotate(-1deg);white-space:nowrap}
+.lv-l1 .hd__level{display:flex;align-items:center;gap:18px;min-width:0}
+.lv-l1 .cloud{flex:none;width:88px;height:66px;display:grid;place-items:center;font:700 46px/1 var(--font-head);color:var(--head);border-radius:48% 52% 44% 56% / 62% 58% 42% 38%;background:radial-gradient(circle at 35% 30%,#fff6c2,#ffd93d 70%);box-shadow:0 4px 0 #d4a900,0 8px 16px rgba(220,160,0,.35)}
+.lv-l1 .hd__lv{display:grid;gap:2px;min-width:0}
+.lv-l1 .hd__lv b{font:700 32px/1 var(--font-head);color:var(--head);white-space:nowrap}
+.lv-l1 .hd__lv span{font-size:20px;font-weight:700;color:var(--ink-2);white-space:nowrap}
+.lv-l1 .tools .icon-btn{box-shadow:var(--sh-1);border-color:#bfe5de}
+.lv-l1 .icon-btn[aria-expanded="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ----- body ----- */
+.lv-l1 .body{display:grid;grid-template-columns:minmax(0,1fr);gap:0;min-height:0;min-width:0;padding:6px 0 12px;outline:none}
+.lv-l1 .stage-host{border:3px solid var(--stage-line)}
+.lv-l1 .side{display:grid;grid-template-rows:auto;align-content:start;gap:12px;min-height:0;min-width:0}
+.lv-l1 .panel{border-width:3px;border-radius:26px;padding:14px 20px;gap:10px}
+.lv-l1 .panel__h{font-size:28px}
+.lv-l1 .now{display:grid;gap:2px}
+.lv-l1 .now b{font:700 28px/1.6 var(--font-head);color:var(--brand);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lv-l1 .now span{font-size:20px;font-weight:700;color:var(--muted)}
+.lv-l1 .meterrow{display:flex;align-items:center;gap:14px}
+.lv-l1 .meterrow .meter{flex:1;height:26px;border:3px solid #c7e6e0;background:#e1f4f0}
+.lv-l1 .pctbub{flex:none;min-width:86px;text-align:center;font:700 28px/1 var(--font-head);color:#fff;background:#2f5a66;border-radius:var(--r-pill);padding:8px 14px}
+.lv-l1 .small{font-size:20px;font-weight:700;color:var(--ink-2);text-align:center}
+.lv-l1 .small b{color:var(--brand)}
+.lv-l1 .panel--learn .mslist{gap:7px}
+.lv-l1 .panel--learn .mslist li{padding:4px 12px 4px 8px;border-radius:16px;background:var(--surface-2)}
+.lv-l1 .panel--learn .mslist li:nth-child(1){background:#d7f3ee}
+.lv-l1 .panel--learn .mslist li:nth-child(2){background:#fff0d6}
+.lv-l1 .panel--learn .mslist li:nth-child(3){background:#dcf6e2}
+.lv-l1 .panel--learn .mslist li:nth-child(4){background:#dcefff}
+.lv-l1 .panel--learn .mslist li:nth-child(5){background:#ffe1ec}
+.lv-l1 .panel--learn .mslist li:nth-child(6){background:#ffe9d2}
+.lv-l1 .panel--learn .mslist li.is-cur{box-shadow:0 0 0 3px var(--brand)}
+.lv-l1 .panel--learn .mslist .n{width:34px;height:34px;font-size:18px}
+
+/* ----- footer ----- */
+.lv-l1 .actions{grid-template-columns:auto minmax(0,1fr) auto;gap:18px}
+.lv-l1 .prog{flex:none;gap:4px;justify-content:center}
+.lv-l1 .prog .pb{width:28px;height:28px}
+.lv-l1 .prog .mb{width:54px;height:54px}
+.lv-l1 .btn--primary{background:linear-gradient(180deg,#2fbfab,#0a8a7b);box-shadow:0 6px 0 #075f56,0 12px 26px rgba(80,40,170,.32)}
+.lv-l1 .btn--primary:active:enabled{box-shadow:0 1px 0 #075f56}
+
+/* ----- "What I am learning" popover (opened from the book icon) ----- */
+.lv-l1 .pop{position:absolute;z-index:60;top:150px;right:24px;width:400px;border-width:3px;border-radius:26px;padding:16px 20px;box-shadow:0 18px 50px rgba(6,70,80,.35)}
+.lv-l1 .pop .mslist{gap:7px}
+.lv-l1 .pop .mslist li{padding:6px 12px 6px 8px;border-radius:16px;background:var(--surface-2)}
+.lv-l1 .pop .mslist li:nth-child(1){background:#d7f3ee}
+.lv-l1 .pop .mslist li:nth-child(2){background:#fff0d6}
+.lv-l1 .pop .mslist li:nth-child(3){background:#dcf6e2}
+.lv-l1 .pop .mslist li:nth-child(4){background:#dcefff}
+.lv-l1 .pop .mslist li:nth-child(5){background:#ffe1ec}
+.lv-l1 .pop .mslist li:nth-child(6){background:#ffe9d2}
+.lv-l1 .pop .mslist li.is-cur{box-shadow:0 0 0 3px var(--brand)}
+.lv-l1 .pop .mslist .n{width:36px;height:36px;font-size:18px}
+
+/* ----- the rounded progress bar: badge trail + percentage pill live inside one pill-shaped container ----- */
+.lv-l1 .dockwrap{justify-self:center;display:flex;align-items:center;gap:16px;min-width:0;max-width:100%;height:var(--dock-h);padding:0 14px 0 30px;background:rgba(255,255,255,.92);border:3px solid #c0e4dd;border-radius:var(--r-pill);box-shadow:var(--sh-1)}
+.lv-l1 .dockwrap .dock{flex:0 1 auto;width:max-content;max-width:100%;height:100%;padding:0;background:transparent;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.lv-l1 .dockwrap .dock--hint{flex:1 1 auto;width:auto;height:62px;padding:0 24px;background:#fff8d6;border:2px solid #ffd93d;border-radius:var(--r-pill)}
+.lv-l1 .trail-pct{flex:none;font:700 28px/1.2 var(--font-head);color:#1c2a5a;background:#dff6e5;border:2px solid #bfe8cb;padding:7px 22px;border-radius:var(--r-pill);font-variant-numeric:tabular-nums}
+
+/* the "tap the repeated rows" table: a little tighter so it never scrolls */
+.lv-l1 .t-tbl{border-spacing:0 6px;font-size:28px}
+.lv-l1 .t-tbl th{padding:10px 24px;font-size:26px}
+.lv-l1 .t-tbl td{padding:8px 24px}
